@@ -1,0 +1,7 @@
+export const eventConfig = {
+  brandName: 'ESCAPE',
+  eventName: 'ESCAPE001',
+  eventDate: '2026-08-22T18:00:00+03:00',
+  whatsappNumber: '905376470903',
+  logoPath: '/images/escape-logo.svg'
+};
